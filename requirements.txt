@@ -1,0 +1,32 @@
+# Core dependencies (pinned versions for stability)
+torch>=2.0.0
+transformers>=4.35.0
+
+# LangChain - IMPORTANT: Use these specific versions to avoid import errors
+langchain>=0.1.0
+langchain-community>=0.0.38
+langchain-core>=0.1.0
+
+# Vector store and embeddings
+faiss-cpu>=1.7.4  # Use faiss-gpu if you have CUDA
+sentence-transformers>=2.2.2
+
+# Text processing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+pandas>=2.0.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional but recommended
+python-dotenv>=1.0.0  # For environment variables
+
+# ===== GPU Support (Uncomment if you have NVIDIA GPU) =====
+# faiss-gpu>=1.7.4  # Replace faiss-cpu with this
+# accelerate>=0.24.0  # For faster GPU inference
+
+# ===== Advanced Features (Uncomment if needed) =====
+# bitsandbytes>=0.41.0  # For 8-bit/4-bit quantization (Linux/WSL only)
+# sentencepiece>=0.1.99  # Required for some models like LLaMA
